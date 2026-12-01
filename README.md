@@ -1,5 +1,9 @@
 # 💳 Automated Loan Approval Prediction System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loan-approval-prediction-gq6jh7m8avjayypdeh3hby.streamlit.app/)
+
+> **🌐 Live Demo:** [https://loan-approval-prediction-gq6jh7m8avjayypdeh3hby.streamlit.app/](https://loan-approval-prediction-gq6jh7m8avjayypdeh3hby.streamlit.app/)
+
 An end-to-end, reproducible Machine Learning system designed to evaluate loan applicant eligibility based on historical credit underwriting records. Built with a modular software architecture, leak-free Scikit-learn pipelines, cross-validation model benchmarking, post-hoc explainability, and an interactive Streamlit web dashboard.
 
 ---
@@ -76,7 +80,7 @@ loan-approval-prediction/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/loan-approval-prediction.git
+git clone https://github.com/Kunal-codes06/loan-approval-prediction.git
 cd loan-approval-prediction
 ```
 
