@@ -1,0 +1,53 @@
+{
+    "model_name": "Random Forest",
+    "selection_metric": "Mean CV ROC-AUC",
+    "cv_performance": {
+        "Model": "Random Forest",
+        "accuracy_mean": 0.7962275819418677,
+        "accuracy_std": 0.044603280880529665,
+        "precision_mean": 0.7839834270547141,
+        "precision_std": 0.03486474819948121,
+        "recall_mean": 0.9733099209833188,
+        "recall_std": 0.0236405327539774,
+        "f1_mean": 0.8680470617751492,
+        "f1_std": 0.026459361374406753,
+        "roc_auc_mean": 0.7726703767689068,
+        "roc_auc_std": 0.08171232121869072
+    },
+    "test_performance": {
+        "accuracy": 0.8536585365853658,
+        "precision": 0.8316831683168316,
+        "recall": 0.9882352941176471,
+        "f1": 0.9032258064516129,
+        "roc_auc": 0.8848297213622291
+    },
+    "feature_names": [
+        "Gender_Female",
+        "Gender_Male",
+        "Married_No",
+        "Married_Yes",
+        "Dependents_0",
+        "Dependents_1",
+        "Dependents_2",
+        "Dependents_3+",
+        "Education_Graduate",
+        "Education_Not Graduate",
+        "Self_Employed_No",
+        "Self_Employed_Yes",
+        "Property_Area_Rural",
+        "Property_Area_Semiurban",
+        "Property_Area_Urban",
+        "Credit_History",
+        "ApplicantIncome",
+        "CoapplicantIncome",
+        "LoanAmount",
+        "Loan_Amount_Term",
+        "TotalIncome",
+        "Loan_to_Income_Ratio"
+    ],
+    "target_mapping": {
+        "0": "Rejected",
+        "1": "Approved"
+    },
+    "random_state": 42
+}

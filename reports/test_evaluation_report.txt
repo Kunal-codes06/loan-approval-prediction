@@ -1,0 +1,25 @@
+======================================================================
+LOAN APPROVAL PREDICTION - TEST SET EVALUATION REPORT
+======================================================================
+
+Selected Model: Random Forest
+Selection Criterion: Highest Mean CV ROC-AUC
+
+Test Set Classification Report:
+              precision    recall  f1-score   support
+
+Rejected (0)     0.9545    0.5526    0.7000        38
+Approved (1)     0.8317    0.9882    0.9032        85
+
+    accuracy                         0.8537       123
+   macro avg     0.8931    0.7704    0.8016       123
+weighted avg     0.8696    0.8537    0.8404       123
+
+Test Set Summary Metrics:
+  - accuracy  : 0.8537
+  - precision : 0.8317
+  - recall    : 0.9882
+  - f1        : 0.9032
+  - roc_auc   : 0.8848
+
+======================================================================
